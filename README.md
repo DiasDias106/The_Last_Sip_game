@@ -15,7 +15,7 @@
 
 ## 📖 About
 
-**The Last Sip** is a 3D dungeon game in early development. The current build sets up the foundation of the world: a modular stone dungeon (*masmorra*), atmospheric lighting with URP post-processing, and a 4K HDR night-sky skybox.
+**The Last Sip** is a 3D dungeon game in early development. The current build sets up the foundation of the world: a modular stone dungeon, atmospheric lighting with URP post-processing, and a 4K HDR night-sky skybox.
 
 > 🚧 The project is at the prototype stage: the environment and rendering pipeline are in place, and gameplay systems are next.
 
@@ -48,7 +48,7 @@ git clone https://github.com/DiasDias106/The_Last_Sip_game.git
 ```
 1. Open **Unity Hub**, then **Add**, then **Add project from disk**, and select the cloned folder.
 2. Wait for the first import to finish (it can take a few minutes).
-3. Open `Assets/Scenes/masmorra_spawn.unity` and press **Play** ▶️.
+3. Open `Assets/Scenes/dungeon_spawn.unity` and press **Play** ▶️.
 
 ## 📁 Project Structure
 
@@ -56,9 +56,9 @@ git clone https://github.com/DiasDias106/The_Last_Sip_game.git
 Assets/
 ├── Fantastic Dungeon Pack/   # Third-party modular dungeon environment (models, textures, prefabs)
 ├── Scenes/
-│   └── masmorra_spawn.unity  # Main scene: dungeon spawn area
+│   └── dungeon_spawn.unity  # Main scene: dungeon spawn area
 ├── Settings/                 # URP assets, renderers and volume profiles (PC + Mobile)
-├── Texturas/Nightsky/        # Night-sky HDRI and skybox material
+├── Textures/Nightsky/        # Night-sky HDRI and skybox material
 └── InputSystem_Actions.inputactions
 Packages/                     # Unity package manifest
 ProjectSettings/              # Unity project configuration
